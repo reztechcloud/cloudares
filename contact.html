@@ -1,0 +1,18 @@
+---
+title: Contact
+description: Talk to Cloudares about AI, data platforms, Salesforce, custom software or support. Offices in Melbourne, Manor Lakes and Kochi.
+---
+<section class="shead contact"><div class="wrap two">
+<div><h1>Tell us what you are trying to fix</h1><p class="lead">A few sentences is enough. We will reply with questions, a view on whether we can help, and a sensible first step.</p>
+<p class="direct"><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a><a href="mailto:{{ site.email }}">{{ site.email }}</a></p></div>
+<form id="contact" action="{{ site.form_action }}" method="POST">
+<p><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></p>
+<p><label for="email">Email</label><input id="email" name="_replyto" type="email" autocomplete="email" required></p>
+<p><label for="phone">Phone <small>(optional)</small></label><input id="phone" name="phone" type="tel" autocomplete="tel"></p>
+<p><label for="topic">What is it about?</label><select id="topic" name="topic"><option value="">Choose one</option>{% for s in site.data.services %}<option>{{ s.name }}</option>{% endfor %}<option>Something else</option></select></p>
+<p class="full"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></p>
+<p class="hp" aria-hidden="true"><label for="gotcha">Leave this empty</label><input id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></p>
+<p class="full"><button class="btn" type="submit">Send message</button></p>
+<p class="full status" role="status"></p>
+</form></div></section>
+<section class="band"><div class="wrap"><h2>Offices</h2><div class="offices big">{% for o in site.data.offices %}<address><b>{{ o.city }}</b><span>{{ o.role }}</span>{{ o.lines | join: "<br>" }}</address>{% endfor %}</div></div></section>

@@ -1,0 +1,12 @@
+- city: Melbourne
+  role: Registered office
+  lines: ["1111/33 Mackenzie Street", "Melbourne VIC 3000", "Australia"]
+  country: AU
+- city: Manor Lakes
+  role: Branch office
+  lines: ["13 Michigan Crescent", "Manor Lakes VIC 3024", "Australia"]
+  country: AU
+- city: Kochi
+  role: India office
+  lines: ["Remi Villa, Kakkanad", "Kochi, Kerala", "India"]
+  country: IN

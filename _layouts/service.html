@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<section class="shead">
+  <div class="wrap two">
+    <div>
+      <h1>{{ page.heading }}</h1>
+      <p class="lead">{{ page.lead }}</p>
+      <p class="acts"><a class="btn white" href="contact.html">Talk to us</a></p>
+    </div>
+    <div class="vis">{% assign v = "visuals/" | append: page.visual %}{% include {{ v }} %}</div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>{{ page.offer_title | default: "What we do" }}</h2>
+    <dl class="offers">{% for o in page.offers %}<div><dt>{{ o.name }}</dt><dd>{{ o.text }}</dd></div>{% endfor %}</dl>
+  </div>
+</section>
+{{ content }}
+<section class="band tint">
+  <div class="wrap split">
+    <div>
+      <h2>Good places to start</h2>
+      <ul class="ticks">{% for s in page.starts %}<li>{{ s }}</li>{% endfor %}</ul>
+    </div>
+    <div>
+      <h2>{{ page.tools_title | default: "Tools and platforms" }}</h2>
+      <p class="tools">{{ page.tools | join: ", " }}.</p>
+      <p>{{ page.tools_note | default: "If you already use something else, tell us. We would rather work with what you have than ask you to replace it." }}</p>
+    </div>
+  </div>
+</section>
+{% include cta.html title=page.cta %}
+<nav class="band more" aria-label="Other services"><div class="wrap"><h2>Other services</h2><ul>{% for s in site.data.services %}{% unless s.page == page.name %}<li><a href="{{ s.page }}">{{ s.name }}</a></li>{% endunless %}{% endfor %}</ul></div></nav>
