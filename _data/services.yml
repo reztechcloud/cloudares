@@ -1,8 +1,8 @@
+- {name: Salesforce, page: salesforce.html, tile: salesforce, short: "Sales, Service, quoting and Marketing Cloud, plus health checks for orgs that have grown messy."}
+- {name: Application support and managed services, page: managed-services.html, tile: support, short: "Someone accountable for monitoring, fixing and improving the systems you already run."}
 - {name: AI and automation, page: ai.html, tile: ai, short: "Assistants, document processing and forecasting, built around one real job at a time."}
 - {name: Data platforms, page: data-platforms.html, tile: data, short: "Databricks and Snowflake: set up, migrated to, tidied up and kept within budget."}
-- {name: Salesforce, page: salesforce.html, tile: salesforce, short: "Sales, Service, quoting and Marketing Cloud, plus health checks for orgs that have grown messy."}
 - {name: Custom products, page: custom-products.html, tile: products, short: "Your product idea, or the internal tool nobody sells, designed and engineered from scratch."}
 - {name: Web and app development, page: web-and-app-development.html, tile: web, short: "Websites, customer portals and mobile apps for iOS and Android."}
-- {name: Application support and managed services, page: managed-services.html, tile: support, short: "Someone accountable for monitoring, fixing and improving the systems you already run."}
 - {name: Business and technology consulting, page: consulting.html, tile: consulting, short: "Clear advice on what to buy, what to build and what to leave alone."}
 - {name: Offshore delivery partnerships, page: offshore-partnerships.html, tile: offshore, short: "Engineering capacity for agencies, consultancies and product companies."}
