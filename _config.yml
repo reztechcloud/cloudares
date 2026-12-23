@@ -2,12 +2,12 @@
 title: Cloudares
 url: https://cloudares.com.au
 description: Technology consultancy for AI, data platforms, Salesforce, custom products, web and app development, managed services and offshore delivery partnerships.
-email: hello@cloudares.com.au
+email: team@cloudares.com.au
 phone: "0468 409 476"
 phone_link: "+61468409476"
 # The contact form is emailed to this address by FormSubmit. The first message sends a
 # confirmation link to the address, which must be clicked once before messages arrive.
-form_action: https://formsubmit.co/hello@cloudares.com.au
+form_action: https://formsubmit.co/team@cloudares.com.au
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
 defaults:
   - scope: {path: ""}
