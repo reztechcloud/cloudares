@@ -1,0 +1,5 @@
+<svg viewBox="0 0 360 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<path d="M0 200V168q90-34 180-22t180-14v68z" fill="#ff9a75"/><g fill="none" stroke-linecap="round"><path d="M60 214C90 160 130 170 150 132S96 84 74 62" stroke="#fff" stroke-width="9" stroke-dasharray="2 16"/><path d="M150 132C170 96 150 70 176 40" stroke="#fff" stroke-width="9" stroke-dasharray="2 16"/><path d="M60 214C90 160 130 170 150 132S250 120 284 74" stroke="#0a1a2f" stroke-width="10"/></g>
+<circle cx="74" cy="60" r="11" fill="#fff"/><circle cx="178" cy="36" r="11" fill="#fff"/><path d="M284 82c-30-34-26-62 0-64 26 2 30 30 0 64z" fill="#0969da"/><circle cx="284" cy="44" r="10" fill="#fff"/>
+<g><path d="M232 214v-70h9v70z" fill="#0a1a2f"/><path d="M204 142h74l14 13-14 13h-74z" fill="#fff"/><path d="M262 174h-58l-14 12 14 12h58z" fill="#0969da"/><rect x="216" y="152" width="44" height="6" fill="#0a1a2f"/><rect x="210" y="183" width="36" height="6" fill="#fff"/></g>
+</svg>

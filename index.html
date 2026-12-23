@@ -4,16 +4,16 @@ title: Software, data and AI consultancy
 <section class="hero">
   <div class="wrap">
     <h1>We build, connect and look after the software your business runs on</h1>
-    <div><p>Cloudares is a technology consultancy in Melbourne and Kochi. We work across AI, data, Salesforce and custom products, from the first workshop to everyday support.</p>
-    <p class="acts"><a class="btn white" href="contact.html">Talk to us</a> <a class="plain" href="#services">See what we do</a></p></div>
+    <div><p>AI, data platforms, Salesforce, custom products, web and mobile. One team that can advise, build and support, from the first workshop to everyday use.</p>
+    <p class="acts"><a class="btn white" href="contact.html">Talk to us</a> <a class="plain" href="#services">See what we can do</a></p></div>
   </div>
-  {% include scene.svg %}
+  <ul class="tiles">{% for s in site.data.services %}<li class="t-{{ s.tile }}"><a href="{{ s.page }}"><b>{{ s.name }}</b>{% assign t = "tiles/" | append: s.tile | append: ".svg" %}{% include {{ t }} %}</a></li>{% endfor %}</ul>
 </section>
 
 <section class="band" id="services">
   <div class="wrap">
-    <h2>What we do</h2>
-    <ul class="index">{% for s in site.data.services %}<li><a href="{{ s.page }}"><b>{{ s.name }}</b><span>{{ s.short }}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>{% endfor %}</ul>
+    <h2>What we can take on</h2>
+    <ul class="index">{% for s in site.data.services %}{% assign p = site.pages | where: "name", s.page | first %}<li><a href="{{ s.page }}"><b>{{ s.name }}</b><div><span>{{ s.short }}</span>{% if p.offers %}<em>{% for o in p.offers %}<span>{{ o.name }}</span>{% endfor %}</em>{% endif %}</div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>{% endfor %}</ul>
   </div>
 </section>
 
@@ -42,19 +42,7 @@ title: Software, data and AI consultancy
   </div>
 </section>
 
-<section class="band sun">
-  <div class="wrap two">
-    <div>
-      <h2>Two cities, one longer working day</h2>
-      <p>You deal with people in Melbourne who know your business. Our Kochi team shares the afternoon with them, then keeps going after Melbourne logs off.</p>
-      <p>Agencies, consultancies and product companies can also use that team as their own offshore delivery partner, under their brand or ours.</p>
-      <p class="acts"><a class="btn dark" href="offshore-partnerships.html">Partner with us</a></p>
-    </div>
-    <div>{% include visuals/day.html %}</div>
-  </div>
-</section>
-
-<section class="band">
+<section class="band tint">
   <div class="wrap">
     <h2>How a project runs</h2>
     <ol class="steps">
@@ -74,6 +62,17 @@ title: Software, data and AI consultancy
       <p class="acts"><a class="btn white" href="salesforce.html">Our Salesforce work</a></p>
     </div>
     <dl class="figs"><div><dt>12+ years</dt><dd>average experience among our leaders</dd></div><div><dt>8 industries</dt><dd>our leaders have delivered in</dd></div></dl>
+  </div>
+</section>
+<section class="band sun">
+  <div class="wrap two">
+    <div>
+      <h2>Need more hands? Partner with us</h2>
+      <p>We are also an offshore delivery and technology partner for agencies, consultancies and product companies. Bring in a dedicated team, hand us a defined project, or add one specialist skill.</p>
+      <p>We work under your brand or alongside it, in your tools, with one person accountable for the result.</p>
+      <p class="acts"><a class="btn dark" href="offshore-partnerships.html">How partnerships work</a></p>
+    </div>
+    <div class="vis">{% include visuals/partner.html %}</div>
   </div>
 </section>
 {% include cta.html %}

@@ -1,11 +1,13 @@
 # GitHub Pages builds this site with Jekyll. Edit the content files and push; no other build step.
 title: Cloudares
 url: https://cloudares.com.au
-description: Technology consultancy in Melbourne and Kochi working across AI, data platforms, Salesforce, custom products, web and app development, and managed services.
-email: team@cloudares.com.au
-phone: "+61 468 409 476"
+description: Technology consultancy for AI, data platforms, Salesforce, custom products, web and app development, managed services and offshore delivery partnerships.
+email: hello@cloudares.com.au
+phone: "0468 409 476"
 phone_link: "+61468409476"
-form_action: https://formspree.io/f/xzbyaqod
+# The contact form is emailed to this address by FormSubmit. The first message sends a
+# confirmation link to the address, which must be clicked once before messages arrive.
+form_action: https://formsubmit.co/hello@cloudares.com.au
 exclude: [README.md, Gemfile, Gemfile.lock, vendor]
 defaults:
   - scope: {path: ""}

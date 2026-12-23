@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 {% if page.absolute %}<base href="/">{% endif %}
-<title>{% if page.url == "/" or page.url == "/index.html" %}Cloudares | Software, data and AI consultancy, Melbourne and Kochi{% else %}{{ page.title }} | Cloudares{% endif %}</title>
+<title>{% if page.url == "/" or page.url == "/index.html" %}Cloudares | AI, data, Salesforce and custom software{% else %}{{ page.title }} | Cloudares{% endif %}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{{ page.description | default: site.description }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
@@ -16,17 +16,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0969da">
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/images/icon-180.png">
 <link rel="preload" href="assets/fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 {% if page.url == "/" or page.url == "/index.html" %}<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Cloudares","url":"{{ site.url }}/","logo":"{{ site.url }}/assets/images/logo.png","email":"{{ site.email }}","telephone":"{{ site.phone }}","description":{{ site.description | jsonify }},"address":[{% for o in site.data.offices %}{"@type":"PostalAddress","streetAddress":{{ o.lines[0] | jsonify }},"addressLocality":{{ o.lines[1] | jsonify }},"addressCountry":"{{ o.country }}"}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+{"@context":"https://schema.org","@type":"Organization","name":"Cloudares","url":"{{ site.url }}/","logo":"{{ site.url }}/assets/images/logo.png","email":"{{ site.email }}","telephone":"{{ site.phone_link }}","description":{{ site.description | jsonify }},"address":[{% for o in site.data.offices %}{"@type":"PostalAddress","streetAddress":{{ o.lines[0] | jsonify }},"addressLocality":{{ o.lines[1] | jsonify }},"addressCountry":"{{ o.country }}"}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 </script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="logo" href="index.html"><img src="assets/images/logo.png" width="287" height="93" alt="Cloudares home"></a>
+    <a class="logo" href="index.html"><img src="assets/images/logo.svg" width="262" height="56" alt="Cloudares home"></a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <details class="drop">
@@ -46,7 +47,7 @@
   <div class="wrap">
     <div class="foot-top">
       <div>
-        <img src="assets/images/logo-light.png" width="287" height="93" alt="Cloudares">
+        <img src="assets/images/logo-light.svg" width="262" height="56" alt="Cloudares">
         <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="tel:{{ site.phone_link }}">{{ site.phone }}</a></p>
       </div>
       <ul class="foot-links">{% for s in site.data.services %}<li><a href="{{ s.page }}">{{ s.name }}</a></li>{% endfor %}<li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
