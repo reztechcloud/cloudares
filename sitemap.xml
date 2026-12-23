@@ -5,6 +5,7 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>{{ site.url }}/</loc></url>
 {% for s in site.data.services %}<url><loc>{{ site.url }}/{{ s.page }}</loc></url>
+{% endfor %}{% for s in site.data.salesforce %}<url><loc>{{ site.url }}/{{ s.page }}</loc></url>
 {% endfor %}<url><loc>{{ site.url }}/about.html</loc></url>
 <url><loc>{{ site.url }}/contact.html</loc></url>
 </urlset>

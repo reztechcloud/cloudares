@@ -1,0 +1,3 @@
+# Pages that sit under Salesforce in the menu, footer and sitemap.
+- {name: Salesforce implementation, page: salesforce-implementation.html, short: "A new org, a new cloud, or a rollout that needs rescuing."}
+- {name: Salesforce support and managed services, page: salesforce-managed-services.html, short: "An admin and developer team for the org you already run."}

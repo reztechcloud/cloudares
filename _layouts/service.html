@@ -31,5 +31,11 @@ layout: default
     </div>
   </div>
 </section>
-{% include cta.html title=page.cta %}
+{% if page.faqs %}<section class="band">
+  <div class="wrap">
+    <h2>{{ page.faq_title | default: "Common questions" }}</h2>
+    <dl class="offers">{% for f in page.faqs %}<div><dt>{{ f.q }}</dt><dd>{{ f.a }}</dd></div>{% endfor %}</dl>
+  </div>
+</section>
+{% endif %}{% include cta.html title=page.cta %}
 <nav class="band more" aria-label="Other services"><div class="wrap"><h2>Other services</h2><ul>{% for s in site.data.services %}{% unless s.page == page.name %}<li><a href="{{ s.page }}">{{ s.name }}</a></li>{% endunless %}{% endfor %}</ul></div></nav>
