@@ -1,0 +1,23 @@
+# What the website assistant can answer. It matches words in the visitor's question to `words`.
+# `text` is the reply. `page` and `label` add a link. No AI service is involved.
+start: "Hi, I am the Cloudares website assistant. I give automated answers about what we do, and can pass your question to our team."
+fallback: "I do not have a good answer for that, but our team will. Shall I put your question into the contact form?"
+suggestions: ["What can you do with AI?", "Databricks or Snowflake?", "Can you support our Salesforce?", "Offshore partnerships", "Talk to a person"]
+topics:
+  - {service: ai.html, words: [ai, artificial intelligence, machine learning, chatbot, assistant, agent, automate, automation, forecast, document, invoice, llm, gpt, claude, copilot, agentforce]}
+  - {service: data-platforms.html, words: [data, databricks, snowflake, warehouse, lakehouse, report, reporting, dashboard, analytics, power bi, etl, pipeline]}
+  - {service: salesforce.html, words: [salesforce, crm, cpq, sales cloud, service cloud, marketing cloud, health check, healthcheck, apex, quoting]}
+  - {service: custom-products.html, words: [custom, product, saas, prototype, mvp, startup, idea, internal tool, modernise, legacy, bespoke, software]}
+  - {service: web-and-app-development.html, words: [web, website, mobile, app, ios, android, portal, ecommerce, e-commerce, shopify, wordpress, online store]}
+  - {service: managed-services.html, words: [support, managed, maintain, maintenance, monitoring, outage, sla, administer, administration, cloud operations, aws, azure]}
+  - {service: consulting.html, words: [consulting, consultant, advice, strategy, roadmap, architecture, vendor, business case, process, training]}
+  - {words: [databricks or snowflake, snowflake or databricks, databricks vs snowflake, snowflake vs databricks], text: "Databricks tends to suit teams with engineers or data scientists, large or messy data, or their own models. Snowflake tends to suit teams whose work is mostly SQL and reporting. Many organisations run both.", page: data-platforms.html, label: See how we compare them}
+  - {words: [offshore, partner, partnership, outsource, outsourcing, white label, dedicated team, contractor, augment, developers], text: "We work as an offshore delivery and technology partner for agencies, consultancies and product companies. You can take a dedicated team, hand us a defined project, or add one specialist skill.", page: offshore-partnerships.html, label: How partnerships work}
+  - {words: [price, pricing, cost, how much, rate, rates, budget, quote for, estimate, fee, fees], text: "It depends on the scope, so we do not list prices. Tell us what you need and we will suggest a sensible first step before you commit to anything larger.", page: contact.html, label: Ask for an estimate}
+  - {words: [how long, timeline, how do you work, start a project, get started, next step], text: "We start by understanding the problem, then prove the idea with a small working version before the full build. Timing depends on the scope.", page: contact.html, label: Tell us about your project}
+  - {words: [address, office, offices, location, located, where are you, melbourne, kochi, india, manor lakes, visit], offices: true}
+  - {words: [experience, how many years, who are you, about you, about cloudares, certified, team], text: "Cloudares began as a team of certified Salesforce consultants and architects. Our leaders average more than 12 years of experience.", page: about.html, label: More about us}
+  - {words: [services, what do you do, capabilities, offer], text: "We work across AI, data platforms, Salesforce, custom products, web and app development, application support, consulting and offshore partnerships.", page: "index.html#services", label: See everything we do}
+  - {words: [privacy, personal information], text: "Our privacy page explains what this website collects and how we use it. What you type here stays in your browser unless you send it with the contact form.", page: privacy.html, label: Read the privacy page}
+  - {words: [talk to a person, person, human, call, phone, email, contact, speak, someone, meeting], contact: true}
+  - {words: [hello, hi, hey, good morning, good afternoon], text: "Hello. What would you like to know about?"}

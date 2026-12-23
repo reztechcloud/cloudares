@@ -9,6 +9,7 @@ The Cloudares website. Plain HTML and CSS, built by GitHub Pages with Jekyll whe
 | Service names and one-line summaries | `_data/services.yml` |
 | A page's content | the `.html` file of the same name |
 | Header, footer, page shell | `_layouts/default.html` |
+| What the website assistant answers | `_data/chat.yml` |
 | Colours, type, spacing | `assets/css/site.css` |
 
 Preview locally: `bundle install`, then `bundle exec jekyll serve`.

@@ -116,3 +116,14 @@ input,select,textarea{width:100%;min-height:48px;padding:11px 14px;border:1.5px 
 .hrs{font-size:13px}.tick li{grid-template-columns:minmax(0,1fr);gap:6px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.chat-open{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:20px;z-index:6;min-height:52px;padding:12px 24px;border:2px solid #fff;border-radius:99px 99px 6px;background:var(--ink);color:#fff;font:600 17px/1.2 "Host Grotesk",system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 28px #0a1a2f4d}.chat-open:hover{background:var(--deep)}
+.chat{position:fixed;right:20px;bottom:20px;z-index:7;display:flex;flex-direction:column;width:min(400px,calc(100vw - 24px));height:min(620px,calc(100dvh - 40px));background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 20px 70px #0a1a2f59}.chat[hidden],.chat-open[hidden]{display:none}
+.chat header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 12px 14px 20px;background:var(--blue);color:#fff}.chat header b{display:block;font-size:18px;font-weight:600;line-height:1.25}.chat header small{font-size:14px}
+.chat-close{min-height:44px;padding:8px 14px;border:0;border-radius:var(--r);background:none;color:#fff;font:600 16px "Host Grotesk",system-ui,sans-serif;cursor:pointer}.chat-close:hover{background:var(--deep)}
+.chat-log{position:relative;flex:1;overflow-y:auto;overscroll-behavior:contain;padding:18px 16px;display:flex;flex-direction:column;gap:12px;font-size:16px;line-height:1.45}
+.chat-msg{align-self:flex-start;max-width:90%;padding:13px 16px;border-radius:14px 14px 14px 3px;background:#edf5fe;overflow-wrap:anywhere}.chat-msg.me{align-self:flex-end;border-radius:14px 14px 3px;background:var(--sun)}.chat-msg p{margin:0}.chat-msg p+p{margin-top:10px}.chat-msg ul{margin:8px 0 0 18px;list-style:disc}
+.chat-link{display:block;width:fit-content;padding:8px 0 4px;font-weight:600}
+.chat-chips{display:flex;flex-wrap:wrap;gap:8px}.chat-chips button{min-height:44px;padding:8px 16px;border:1.5px solid var(--blue);border-radius:99px;background:#fff;color:var(--deep);font:500 16px/1.2 "Host Grotesk",system-ui,sans-serif;cursor:pointer;text-align:left}.chat-chips button:hover{background:#e7f1fd}
+form.chat-ask{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);border-radius:0}.chat-ask input{flex:1}
+@media(max-width:600px){.chat{right:12px;bottom:12px;height:min(620px,calc(100dvh - 24px))}.foot{padding-bottom:104px}}
